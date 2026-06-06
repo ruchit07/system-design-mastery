@@ -1,0 +1,17 @@
+{
+  "name": "notification-system-reference",
+  "version": "0.1.0",
+  "description": "Runnable notification-system reference — layered preferences, per-user rate limits, event/job dedup, channel-aware retry with backoff+jitter, circuit breaker, and a dead-letter queue.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "tsx --test src/*.test.ts",
+    "start": "tsx src/index.ts"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.0",
+    "@types/node": "^22.0.0"
+  }
+}
